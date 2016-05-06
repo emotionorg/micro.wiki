@@ -1,4 +1,4 @@
-Yolo!
+Yo!
 
 
 # Projects:
